@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\MechanicsShop.Contracts\MechanicsShop.Contracts.csproj" />
+    <ProjectReference Include="..\MechanicsShop.Application\MechanicsShop.Application.csproj" />
+    <ProjectReference Include="..\MechanicsShop.Infrastructure\MechanicsShop.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>
