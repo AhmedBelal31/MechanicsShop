@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MechanicsShop.Api/MechanicsShop.Api.csproj" />
+    <Project Path="src/MechanicsShop.Application/MechanicsShop.Application.csproj" />
+    <Project Path="src/MechanicsShop.Client/MechanicsShop.Client.csproj" />
+    <Project Path="src/MechanicsShop.Contracts/MechanicsShop.Contracts.csproj" />
+    <Project Path="src/MechanicsShop.Domain/MechanicsShop.Domain.csproj" />
+    <Project Path="src/MechanicsShop.Infrastructure/MechanicsShop.Infrastructure.csproj" />
+  </Folder>
+</Solution>
