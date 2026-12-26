@@ -1,4 +1,4 @@
-﻿namespace MechanicsShop.Domain.Common;
+namespace MechanicShop.Domain.Common;
 
 public abstract class AuditableEntity : Entity
 {
